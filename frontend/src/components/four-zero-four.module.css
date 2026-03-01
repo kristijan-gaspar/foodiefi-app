@@ -1,0 +1,27 @@
+.fourZeroFour{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100%;
+}
+
+.link{
+  cursor: pointer;
+  outline: none;
+  box-shadow: 0 0 2px 1px var(--color-CC);
+  border: none;
+  border-radius: var(--radius-100);
+  color: var(--color-1A);
+  background: var(--color-F2);
+  text-decoration: none;
+  padding: var(--padding-200);
+  font-weight: bold;
+  transition: box-shadow var(--transition-25),
+  background var(--transition-25);
+
+  &:hover{
+    box-shadow: 0 0 2px 1px var(--color-primary);
+    background: var(--color-FF);
+  }
+}

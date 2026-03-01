@@ -1,0 +1,8 @@
+.content{
+  min-height: 100vh;
+  padding: calc(var(--header-height) + (2 * var(--length-1-over-3))) var(--length-1-over-3) var(--length-1-over-3);
+  max-width: min(max(100vmin, 425px), 100%);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}

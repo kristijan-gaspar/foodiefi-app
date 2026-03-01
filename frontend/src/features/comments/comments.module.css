@@ -1,0 +1,31 @@
+.comments {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-100);
+  border-left: 1px solid var(--color-primary-a50);
+  padding-left: var(--padding-100);
+}
+
+.comment {
+  padding: var(--padding-100);
+  border: 1px solid var(--color-CC);
+  border-radius: var(--radius-100);
+
+  &.active {
+    border-color: var(--color-primary);
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+
+  em {
+    font-weight: 300;
+    align-self: end;
+  }
+}
+
+.deleteBtn {
+  justify-self: end;
+}

@@ -1,0 +1,75 @@
+.button, .linkButton{
+  font-weight: bold;
+  border: 1px solid var(--color-CC);
+  color: var(--color-1A);
+  background: 1px solid var(--color-1A);
+  display: flex;
+  gap: var(--gap-50);
+  justify-content: center;
+  align-items: center;
+  height: 2.25em;
+  border-radius: var(--radius-100);
+  cursor: pointer;
+  outline: none;
+  text-transform: uppercase;
+
+  &:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  &:hover{
+    box-shadow: 0 0 2px 1px var(--color-1A-a50);
+  }
+
+  &:focus-visible{
+    box-shadow: 0 0 2px 2px var(--color-1A-a50);
+  }
+}
+
+.linkButton{
+  padding: 0 var(--padding-100);
+}
+
+.primary{
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+
+  &:hover{
+    box-shadow: 0 0 2px 1px var(--color-primary-a50);
+  }
+
+  &:focus-visible{
+    box-shadow: 0 0 2px 2px var(--color-primary-a50);
+  }
+}
+
+.danger{
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+
+  &:hover{
+    box-shadow: 0 0 2px 1px var(--color-danger-a50);
+  }
+
+  &:focus-visible{
+    box-shadow: 0 0 2px 2px var(--color-danger-a50);
+  }
+}
+
+.loader{
+  animation-name: ckw;
+  animation-iteration-count: infinite;
+  transform-origin: 50% 50%;
+  animation-duration: var(--transition-100);
+  animation-timing-function: linear;
+}
+
+@keyframes ckw {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

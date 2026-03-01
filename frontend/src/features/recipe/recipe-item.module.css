@@ -1,0 +1,77 @@
+.recipe {
+  aspect-ratio: 1;
+  border-radius: var(--radius-100);
+  box-shadow: 0 0 2px 1px var(--color-1A-a50);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  object-fit: cover;
+}
+
+.button{
+  height: 1.75em;
+  max-width: calc(100% - var(--padding-100));
+  overflow: hidden;
+  justify-content: inherit;
+  white-space: nowrap;
+  backdrop-filter: blur(1px);
+  background: var(--color-FF-a75);
+}
+
+.title{
+  align-self: start;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  border-left: none;
+}
+
+.author{
+  align-self: end;
+  font-style: italic;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border-right: none;
+}
+
+.header, .footer, .bottom{
+  display: flex;
+  gap: var(--gap-50);
+}
+
+.header{
+  padding: var(--padding-100) 0;
+}
+
+.header, .footer {
+  flex-direction: column;
+}
+
+.image{
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.bottom {
+  padding: 0 var(--padding-100);
+  justify-content: space-between;
+  box-shadow: 0 0 2px 0 var(--color-1A-a50);
+  backdrop-filter: blur(1px);
+  background: var(--color-FF-a75);
+}
+
+.kCal{
+  white-space: nowrap;
+}
+
+.like {
+  align-self: end;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border-right: none;
+}

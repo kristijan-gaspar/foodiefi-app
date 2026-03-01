@@ -1,0 +1,6 @@
+.recipes {
+  display: grid;
+  gap: var(--gap-200);
+  grid-template-columns: repeat(2, 1fr);
+  padding: var(--padding-100);
+}

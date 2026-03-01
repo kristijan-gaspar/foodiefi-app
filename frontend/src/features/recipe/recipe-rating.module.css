@@ -1,0 +1,28 @@
+.rating {
+  display: flex;
+  align-items: center;
+}
+
+.star {
+  width: 1.5em;
+  height: 1.5em;
+  cursor: pointer;
+
+  @media (width <= 425px) {
+    width: 1em;
+    height: 1em;
+  }
+
+  &:hover, &:has(~:hover) {
+    stroke: var(--color-primary);
+    fill: var(--color-primary);
+  }
+}
+
+.filled {
+  fill: var(--color-primary);
+}
+
+.half {
+  fill: var(--color-danger-a50);
+}

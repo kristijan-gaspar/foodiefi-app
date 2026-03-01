@@ -1,0 +1,107 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: var(--header-height);
+  box-shadow: 0 0 4px 2px var(--color-CC);
+  border-radius: var(--radius-100);
+  background: #80808040;
+  backdrop-filter: blur(var(--blur-25));
+  position: fixed;
+  left: var(--length-1-over-3);
+  top: var(--length-1-over-3);
+  right: var(--length-1-over-3);
+  overflow: hidden;
+  z-index: var(--z-index-menu);
+
+  a, .button {
+    aspect-ratio: 1;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    outline: none;
+    box-shadow: 0 0 2px 1px var(--color-CC);
+    border: none;
+    border-radius: var(--radius-100);
+    color: var(--color-1A);
+    background: var(--color-F2);
+    text-decoration: none;
+    padding: 0 var(--padding-100);
+    font-weight: 600;
+    transition: box-shadow var(--transition-25),
+    background var(--transition-25);
+
+    &.active {
+      background: var(--color-primary-a50);
+
+      &:hover {
+        background: var(--color-F2);
+      }
+    }
+
+    &:hover{
+      box-shadow: 0 0 2px 1px var(--color-primary);
+    }
+
+    &:hover:not(.active) {
+      background: var(--color-FF);
+    }
+  }
+}
+
+.right, .title {
+  display: flex;
+  gap: var(--gap-100);
+  height: 100%;
+}
+
+.right {
+  padding: var(--padding-50);
+}
+
+.darkMode {
+  aspect-ratio: 1;
+  cursor: pointer;
+  box-shadow: 0 0 2px 2px var(--color-CC);
+  border-radius: var(--radius-100);
+  padding: var(--padding-100);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  background: var(--color-1A);
+  color: var(--color-F2);
+  transition: border-color var(--transition-25),
+  background var(--transition-25),
+  color var(--transition-25);
+
+  &:hover {
+    background: var(--color-F2);
+    color: var(--color-1A);
+  }
+}
+
+.header .title a {
+  font-weight: bold;
+  border-radius: 0;
+  padding: 0 var(--padding-200);
+  font-size: 1.5em;
+  height: 100%;
+  background: var(--color-primary);
+  border-right: 2px solid transparent;
+  box-shadow: none;
+
+  &.active {
+    background: var(--color-primary);
+
+    &:hover {
+      border-right-color: var(--color-primary);
+    }
+  }
+
+  &:hover:not(.active) {
+    background: var(--color-FF);
+    border-right-color: var(--color-primary);
+  }
+}

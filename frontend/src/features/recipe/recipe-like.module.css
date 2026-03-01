@@ -1,0 +1,20 @@
+.like {
+  align-self: end;
+  backdrop-filter: blur(1px);
+  background-color: var(--color-FF-a75);
+  svg {
+    fill: var(--color-F2);
+  }
+
+  &:hover{
+    background-color: var(--color-primary-a50);
+  }
+  &.liked{
+    svg {
+      fill: var(--color-primary);
+    }
+    &:hover{
+      background-color: var(--color-primary-a50);
+    }
+  }
+}

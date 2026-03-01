@@ -1,0 +1,27 @@
+.title {
+  align-self: center;
+}
+
+.ingredientContainer {
+  border-left: 1px solid var(--color-primary-a50);
+  border-radius: var(--radius-50);
+  padding: var(--padding-100);
+  box-shadow: 0 0 2px 0 var(--color-1A-a50);
+  align-items: end;
+  display: grid;
+  gap: var(--gap-50);
+  grid-template-columns: 1fr 1fr;
+
+  @media (width <= 425px) {
+    grid-template-columns: 1fr;
+    gap: var(--gap-100);
+  }
+}
+
+.buttonWrapper{
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: var(--gap-200);
+}

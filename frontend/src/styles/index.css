@@ -1,0 +1,78 @@
+:root {
+  --color-primary: #ff4000;
+  --color-primary-a50: #ff400080;
+  --color-secondary: #00E5FF;
+  --color-FF: #FFFFFF;
+  --color-F2: #F2F2F2; /*background*/
+  --color-E6: #e6e6e6;
+  --color-CC: #CCCCCC;
+  --color-CC-a50: #CCCCCC80;
+  --color-FF-a75: #FFFFFFbf;
+  --color-1A: #1A1A1A; /*text*/
+  --color-1A-a50: #1A1A1A80;
+
+  --color-warning: orange;
+  --color-danger: #FF0000;
+  --color-danger-a50: #FF000080;
+
+  --header-height: 48px;
+  --menu-height: 60px;
+
+  --blur-25: 2px;
+
+  --length-2-over-1: 24px;
+  --length-1: 24px;
+  --length-1-over-2: 12px;
+  --length-1-over-3: 8px;
+  --length-1-over-4: 6px;
+
+  --radius-50: 4px;
+  --radius-100: 8px;
+
+  --gap-25: 2px;
+  --gap-50: 4px;
+  --gap-100: 8px;
+  --gap-200: 16px;
+
+  --padding-50: 4px;
+  --padding-100: 8px;
+  --padding-200: 16px;
+
+  --transition-25: 0.25s;
+  --transition-100: 1s;
+
+  --width-mobile: 425px;
+
+  --z-index-menu: 100;
+
+  &:has(body.dark) {
+    --color-F2: #0d0d0d;
+    --color-1A: #f2f2f2;
+    --color-1A-a50: #f2f2f280;
+    --color-FF: #000000;
+    --color-E6: #1a1a1a;
+    --color-CC: #333333;
+    --color-CC-a50: #CCCCCC80;
+    --color-FF-a75: #000000bf;
+  }
+
+  @media (width <= 425px) {
+    --header-height: 40px;
+
+    --gap-100: 4px;
+    --gap-200: 8px;
+    --padding-200: 8px;
+  }
+}
+
+#ff-root {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-100);
+}

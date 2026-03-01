@@ -1,0 +1,48 @@
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-25);
+  font-weight: normal;
+
+  span, em {
+    font-weight: 600;
+    overflow-wrap: break-word;
+  }
+
+  input, textarea {
+    background: var(--color-E6);
+    color: var(--color-1A);
+    padding: var(--padding-50) var(--padding-100);
+    outline: none;
+    border: 1px solid var(--color-CC);
+    border-radius: var(--radius-50);
+    width: 100%;
+
+    &[type=checkbox]{
+      height: 1em;
+    }
+
+    &:focus-visible {
+      border-color: transparent;
+      box-shadow: 0 0 2px 1px var(--color-primary);
+    }
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  em {
+    font-size: 0.75em;
+  }
+
+  &.hasError {
+    input {
+      border-color: var(--color-danger);
+    }
+
+    em {
+      color: var(--color-danger);
+    }
+  }
+}

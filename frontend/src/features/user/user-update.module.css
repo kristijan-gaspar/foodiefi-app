@@ -1,0 +1,10 @@
+.title {
+  align-self: center;
+}
+
+.ingredientContainer {
+  align-items: end;
+  display: grid;
+  gap: var(--gap-50);
+  grid-template-columns: 1fr 1fr;
+}
